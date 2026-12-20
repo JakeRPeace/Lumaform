@@ -1,0 +1,6 @@
+.DS_Store
+.install-locally
+.build/
+*.app/
+*.zip
+*.dSYM/
